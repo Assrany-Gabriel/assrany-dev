@@ -112,7 +112,9 @@ body{
         transform: translateY(0);
     }
 }
-
-
+.right2 {
+    width: 70%;
+    padding: 20px;
+}
 
 
